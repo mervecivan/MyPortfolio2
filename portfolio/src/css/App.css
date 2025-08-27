@@ -1,0 +1,43 @@
+/* Genel Bootstrap butonlarının üzerine özel renkler ekliyoruz */
+.btn-purple {
+  background-color: #6a0dad; /* Mor */
+  color: white;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.btn-purple:hover {
+  background-color: #4b0082;
+}
+
+/* Turuncu buton örneği */
+.btn-orange {
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.btn-orange:hover {
+  background-color: #cc5200;
+}
+
+/* Turkuaz/Yeşil buton örneği */
+.btn-teal {
+  background-color: #20c997;
+  color: white;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.btn-teal:hover {
+  background-color: #198754;
+}
+
+/* Genel stil ipuçları */
+.btn {
+  border-radius: 5px; /* Hafif yuvarlak köşeler */
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
